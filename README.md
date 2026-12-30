@@ -57,7 +57,7 @@ Archive files are DWG. Blocks made to your size come as DXF, which AutoCAD opens
 
 ## Free and paid
 
-Searching and looking at drawings is free with an account. A free account can download one archive drawing a day, and part of the made-to-size blocks. [Premium](https://opencadfiles.com/premium/) opens everything with unlimited downloads; fair use applies.
+Searching and looking at drawings is free with an account. A free account has a small daily download allowance. [Premium](https://opencadfiles.com/premium/) opens everything with unlimited downloads; fair use applies.
 
 There is also a [free library](https://opencadfiles.com/) of DWG blocks that needs no account and no AI.
 
